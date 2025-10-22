@@ -1,0 +1,10 @@
+langgraph 
+langchain 
+langchain-ollama 
+playwright 
+pillow
+pydantic
+rich
+tenacity
+langchain-openai
+python-dotenv
